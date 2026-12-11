@@ -457,6 +457,10 @@
             </div>
             <div class="job-company">Raycash</div>
             <ul class="job-bullets">
+              <li>Led Raycash's shift to agent-driven development, designing and rolling out a single, unified end-to-end workflow (spec → plan → implement → review → merge) that the entire engineering team uses to ship software with AI coding agents.</li>
+              <li>Built multi-agent "swarm" orchestration on top of herdr and Rex: a coordinating agent decomposes work into parallel units, spins up specialised agents (Claude Code, Codex) side by side in isolated git worktrees and branches, tracks their state (working / blocked / done), and hands work between them through each tool's CLI and API.</li>
+              <li>Codified team knowledge into reusable agent context — shared skills, prompt templates, and project-level agent instructions encoding Raycash's architecture, Rust conventions, and security/compliance rules — so every engineer's agents produce consistent, reviewable output.</li>
+              <li>Built quality and safety gates into the agent loop: agent-authored changes pass the same CI, tests, linters, and human code review as hand-written code, with automated agent reviewers as an additional pass, letting a small team move faster without lowering the bar on a regulated fintech codebase.</li>
               <li>Define and own the technical vision for Raycash — a privacy-first fintech platform combining self-custody blockchain technology with traditional banking products (IBAN, virtual debit card, instant global transfers).</li>
               <li>Designed and built the entire Rust back-end from the ground up: a Cargo workspace of microservices covering HTTP APIs, blockchain indexers, async queue consumers, real-time WebSocket delivery, and scheduled cron jobs.</li>
               <li>Implemented confidential token transfer infrastructure using Fully Homomorphic Encryption (FHE), keeping on-chain balances and amounts encrypted at all times while remaining auditable for compliance purposes.</li>
@@ -469,7 +473,7 @@
               <li>Designed and launched confidential yield vaults: users shield USDC into FHE-encrypted cUSDC in a single transaction, deposit into a Morpho-backed lending vault, and earn yield — all with balances, amounts, and positions kept encrypted on-chain while remaining auditable for compliance. The architecture plugs into existing DeFi infrastructure without structural modification, demonstrating confidential assets as a drop-in layer.</li>
               <li>Shipped MCP (Model Context Protocol) server support, exposing Raycash's API as a structured tool surface for LLM agents and third-party developers — enabling AI-driven workflows (balance queries, transfers, compliance checks) and simplifying integration without bespoke API wrappers.</li>
             </ul>
-            <div class="job-stack"><strong>Stack:</strong> Rust · Actix-web · SQLx · PostgreSQL · RabbitMQ · Ethereum/EVM · FHE · Kubernetes · Docker · Prometheus · Grafana</div>
+            <div class="job-stack"><strong>Stack:</strong> Rust · Actix-web · SQLx · PostgreSQL · RabbitMQ · Ethereum/EVM · FHE · Kubernetes · Docker · Prometheus · Grafana · Claude Code · Codex · herdr · Rex · MCP</div>
           </div>
         </div>
 
